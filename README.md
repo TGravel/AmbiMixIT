@@ -1,8 +1,6 @@
 # AmbiMixIT
 Repository for Unsupervised Ambisonic Source Separation via Mixture-Invariant Training. Code for the main models and archived experimental results.
 
-TODO: Include plot and maybe 2-3 audios
-
 ## Source
 The original author of this MixIT (MixCycle) implementation is Ertuğ Karamatlı [MixCycle Repository](https://github.com/ertug/MixCycle). The PyTorch MixIT method has been adapted for Ambisonic Audio.
 
